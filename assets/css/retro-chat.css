@@ -693,3 +693,213 @@
     text-align: center;
   }
 }
+
+/* ==========================================================================
+   AI Chat Simulator Modal Dialog & Controls
+   ========================================================================== */
+body.chat-modal-open {
+  overflow: hidden !important;
+}
+
+/* Modal Overlay Backdrop */
+.chat-simulator-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.22s ease, visibility 0.22s ease;
+}
+
+.chat-simulator-modal-backdrop.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Window inside the Modal */
+.retro-chat-window.modal-window {
+  margin: 0;
+  max-width: 860px;
+  width: 100%;
+  max-height: min(92vh, 820px);
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 6px 6px 0 var(--dark-edge), 0 24px 48px rgba(0, 0, 0, 0.45);
+  transform: translateY(16px) scale(0.98);
+  transition: transform 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.chat-simulator-modal-backdrop.is-active .retro-chat-window.modal-window {
+  transform: translateY(0) scale(1);
+}
+
+/* Maximized / Fullscreen Toggle */
+.retro-chat-window.modal-window.is-maximized {
+  max-width: 98vw;
+  width: 98vw;
+  max-height: 96vh;
+  height: 96vh;
+}
+
+.retro-chat-window.modal-window .retro-chat-viewport {
+  flex: 1 1 auto;
+  min-height: 260px;
+  max-height: none;
+  overflow-y: auto;
+}
+
+/* Close & Window Control Buttons */
+.media-win-btn.btn-modal-close {
+  color: #991b1b;
+  font-weight: bold;
+}
+
+.media-win-btn.btn-modal-close:hover {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.btn-modal-exit {
+  background-color: #e5e0d3;
+  color: #991b1b;
+  border-color: #b0a996;
+  font-weight: 700;
+}
+
+.btn-modal-exit:hover {
+  background-color: #991b1b;
+  color: #ffffff;
+  border-color: #7f1d1d;
+}
+
+/* Trigger Button - "Try Live AI Chat Simulator" */
+.btn-ai-simulator {
+  background: linear-gradient(180deg, #1f2f55 0%, #14203b 100%);
+  color: #ffffff !important;
+  border-top-color: #5c7cb5;
+  border-left-color: #5c7cb5;
+  border-right-color: var(--dark-edge);
+  border-bottom-color: var(--dark-edge);
+  box-shadow: 2px 2px 0 var(--dark-edge);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.btn-ai-simulator:hover {
+  background: linear-gradient(180deg, #2b3f70 0%, #1b2a4c 100%);
+  color: #ffdf80 !important;
+  transform: translateY(-1px);
+  box-shadow: 3px 3px 0 var(--dark-edge);
+}
+
+.btn-ai-simulator:active {
+  transform: translate(1px, 1px);
+  box-shadow: none;
+}
+
+.btn-ai-simulator .ai-bot-icon {
+  display: inline-flex;
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+/* Error Alert Banner */
+.chat-error-banner {
+  background: #fef2f2;
+  border: 1px solid #f87171;
+  color: #991b1b;
+  padding: 8px 12px;
+  margin: 0 8px 8px;
+  font-size: 0.84rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  animation: chatMsgFade 0.2s ease-out;
+}
+
+.chat-error-banner span {
+  color: #991b1b;
+  font-weight: 500;
+}
+
+.chat-error-dismiss {
+  background: none;
+  border: none;
+  color: #991b1b;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 2px 6px;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+.chat-error-dismiss:hover {
+  background-color: #fee2e2;
+}
+
+/* Input Shake Animation for Empty/Invalid Submission */
+@keyframes input-shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+.chat-text-input.input-shake {
+  animation: input-shake 0.32s ease-in-out;
+  border-color: #dc2626 !important;
+}
+
+/* Mobile Adjustments for Modal */
+@media (max-width: 640px) {
+  .chat-simulator-modal-backdrop {
+    padding: 6px;
+  }
+
+  .retro-chat-window.modal-window {
+    max-height: 98vh;
+    height: 96vh;
+  }
+
+  .retro-chat-window.modal-window .retro-chat-viewport {
+    min-height: 200px;
+    padding: 10px 8px;
+  }
+
+  .chat-chips-bar {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .chat-chips-bar::-webkit-scrollbar {
+    height: 3px;
+  }
+
+  .chat-chips-bar::-webkit-scrollbar-thumb {
+    background: var(--bevel-shadow);
+  }
+
+  .chat-prompt-chip {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+}
+

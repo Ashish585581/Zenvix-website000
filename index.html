@@ -22,6 +22,7 @@
 
   <!-- Shared Stylesheet -->
   <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/retro-chat.css">
 
   <!-- LocalBusiness Schema -->
   <script type="application/ld+json">
@@ -126,6 +127,10 @@
             </p>
             <div class="hero-actions">
               <a href="#services" class="btn btn-secondary">Explore Services</a>
+              <button type="button" class="btn btn-ai-simulator" data-open-chat-simulator aria-haspopup="dialog" aria-label="Try Live AI Chat Simulator">
+                <span class="ai-bot-icon" aria-hidden="true">🤖</span>
+                <span>Try Live AI Chat Simulator</span>
+              </button>
               <a href="/demo/" class="btn btn-primary">Request a Demo</a>
               <a href="https://wa.me/918509352128?text=Hi%20Zenvix%2C%20I%E2%80%99d%20like%20to%20know%20more%20about%20your%20automation%20services." 
                  class="btn btn-whatsapp" 
@@ -264,6 +269,9 @@
               <h3>WhatsApp AI Chatbots</h3>
               <p>Answer customer questions, capture leads and help customers request bookings on WhatsApp.</p>
               <div class="service-card-actions">
+                <button type="button" class="btn btn-secondary btn-small" data-open-chat-simulator aria-haspopup="dialog" style="width: 100%; margin-bottom: 8px;">
+                  <span>🤖</span> <span>Try Live AI Chat Simulator</span>
+                </button>
                 <a href="/services/whatsapp-ai-chatbots/" class="view-details">View Details &rarr;</a>
                 <a href="https://wa.me/918509352128?text=Hi%20Zenvix%2C%20I%E2%80%99d%20like%20to%20enquire%20about%20WhatsApp%20AI%20Chatbots.%20Please%20share%20the%20details." 
                    class="btn btn-whatsapp btn-small"
@@ -422,6 +430,9 @@
               <h3>Star Gym &amp; Fitness</h3>
               <p>Aria is an AI WhatsApp chatbot supporting Star Gym &amp; Fitness across 9 branches in India. It helps answer member and prospect questions, handles enquiries and supports booking requests across the branches.</p>
               <div class="work-card-footer">
+                <button type="button" class="btn btn-primary btn-small" data-open-chat-simulator aria-haspopup="dialog">
+                  <span>🤖</span> <span>Try Live AI Chat Simulator</span>
+                </button>
                 <a href="/work/star-gym/" class="btn btn-secondary btn-small">View Project Details &rarr;</a>
                 <a href="https://wa.me/918509352128?text=Hi%20Zenvix%2C%20I%E2%80%99d%20like%20to%20enquire%20about%20a%20setup%20like%20Star%20Gym%20%26%20Fitness." 
                    class="btn btn-whatsapp btn-small"
@@ -810,8 +821,130 @@
     </div>
   </footer>
 
+  <!-- =========================================================================
+       LIVE AI CHAT SIMULATOR MODAL (ARIA AI // STAR GYM CONCIERGE)
+       ========================================================================= -->
+  <div id="ai-chat-simulator-modal" class="chat-simulator-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-simulator-title" hidden>
+    <div class="retro-chat-window modal-window" id="gym-ai-chat-simulator-modal">
+      <!-- Retro Window Title Bar -->
+      <div class="retro-title-strip">
+        <div class="title-left">
+          <span class="retro-box-dots"><span></span><span></span></span>
+          <span id="modal-simulator-title">ZENVIX_AI_SIMULATOR.EXE // ARIA_AI_STAR_GYM_CONCIERGE</span>
+        </div>
+        <div class="media-window-controls">
+          <button type="button" class="media-win-btn btn-modal-max" aria-label="Maximize window" title="Expand / Standard">□</button>
+          <button type="button" class="media-win-btn btn-modal-close" aria-label="Close chat simulator" title="Close (Esc)">✕</button>
+        </div>
+      </div>
+
+      <!-- Retro Window Menu Bar -->
+      <div class="retro-window-menu" aria-hidden="true">
+        <span><u>F</u>ile</span>
+        <span><u>E</u>dit</span>
+        <span><u>V</u>iew</span>
+        <span><u>M</u>essenger</span>
+        <span><u>A</u>udio</span>
+        <span class="menu-close-action" style="margin-left: auto; cursor: pointer;" title="Close dialog">Close [Esc]</span>
+      </div>
+
+      <!-- Chat App Header -->
+      <div class="chat-app-header">
+        <div class="chat-ai-profile">
+          <div class="chat-avatar-box" aria-hidden="true">
+            <div class="avatar-pixel-face">
+              <span class="avatar-eye left"></span>
+              <span class="avatar-eye right"></span>
+              <span class="avatar-mouth"></span>
+            </div>
+          </div>
+          <div class="chat-profile-meta">
+            <h4>Aria AI — Star Gym Concierge</h4>
+            <p><span class="online-indicator">● Online</span> • WhatsApp Cloud API • 9 Branches • <em>Live AI Simulator</em></p>
+          </div>
+        </div>
+
+        <!-- Simulator Controls -->
+        <div class="chat-header-actions">
+          <div class="chat-audio-wave" aria-hidden="true" title="Audio voice frequency">
+            <span class="wave-bar"></span>
+            <span class="wave-bar"></span>
+            <span class="wave-bar"></span>
+            <span class="wave-bar"></span>
+          </div>
+          <button type="button" class="chat-tool-btn btn-voice is-active" aria-pressed="true" aria-label="Toggle voice speech synthesis">
+            <span>🔊</span> <span>Voice: ON</span>
+          </button>
+          <button type="button" class="chat-tool-btn btn-reset" aria-label="Reset conversation">
+            <span>↺</span> <span>Reset</span>
+          </button>
+          <button type="button" class="chat-tool-btn btn-modal-exit" aria-label="Close simulator">
+            <span>✕</span> <span>Close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Main Scrollable Chat Log -->
+      <div class="retro-chat-viewport" role="log" aria-live="polite" aria-label="Live conversation with Aria AI">
+        <!-- Messages dynamically populated by retro-chat.js -->
+      </div>
+
+      <!-- Typing Indicator -->
+      <div class="chat-typing-box" aria-hidden="true" style="display: none;">
+        <span>Aria AI is typing</span>
+        <div class="typing-dot-anim">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <!-- Error Alert Banner -->
+      <div class="chat-error-banner" style="display: none;" role="alert">
+        <span>⚠️ Unable to process message. Please check input and try again.</span>
+        <button type="button" class="chat-error-dismiss" aria-label="Dismiss error">✕</button>
+      </div>
+
+      <!-- Chat Input & Quick Action Chips -->
+      <div class="chat-input-deck">
+        <div class="chat-chips-bar" aria-label="Quick questions">
+          <span class="chips-label">QUICK PROMPT:</span>
+          <button type="button" class="chat-prompt-chip" data-action="pricing">💰 Pricing Plans</button>
+          <button type="button" class="chat-prompt-chip" data-action="demo">🏋️ Book Free Demo</button>
+          <button type="button" class="chat-prompt-chip" data-action="branches">📍 Gym Branches</button>
+          <button type="button" class="chat-prompt-chip" data-action="trainers">💪 Trainers</button>
+          <button type="button" class="chat-prompt-chip" data-action="facilities">🧖 Facilities &amp; Steam</button>
+          <button type="button" class="chat-prompt-chip" data-action="timings">⏰ Operating Hours</button>
+        </div>
+
+        <form class="chat-form-row" onsubmit="return false;">
+          <input type="text" 
+                 class="chat-text-input" 
+                 placeholder="Ask about plans, timings, facilities, or book a free trial..." 
+                 aria-label="Message to Aria AI">
+          <button type="submit" class="chat-send-btn" aria-label="Send message">
+            <span>↵</span> <span>SEND</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Bottom WhatsApp Call-To-Action Dock -->
+      <div class="chat-bottom-cta">
+        <div class="chat-bottom-cta-text">
+          <strong>Want this exact WhatsApp bot for your gym or business?</strong> Custom branded &amp; deployed in 48 hours.
+        </div>
+        <a href="https://wa.me/918509352128?text=Hi%20Zenvix%2C%20I%20tested%20the%20AI%20Chat%20Simulator%20on%20your%20website%20and%20want%20to%20discuss%20a%20similar%20system%20for%20my%20business." 
+           class="btn btn-whatsapp btn-small" 
+           target="_blank" 
+           rel="noopener noreferrer">
+          <img src="/assets/icons/whatsapp.svg" alt="" aria-hidden="true" width="16" height="16">
+          <span>Deploy This for Your Business</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
   <!-- Scripts -->
   <script src="/assets/js/config.js"></script>
   <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/retro-chat.js"></script>
 </body>
 </html>
