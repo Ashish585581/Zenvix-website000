@@ -937,6 +937,7 @@ select:focus-visible {
   box-shadow: 4px 4px 0 var(--dark-edge);
   display: flex;
   flex-direction: column;
+  height: 100%;
 }
 
 .work-card-content {
@@ -946,7 +947,9 @@ select:focus-visible {
   flex-grow: 1;
 }
 
-.work-frame {
+.work-card .work-frame {
+  height: 210px;
+  width: 100%;
   margin-bottom: 20px;
   border: 2px solid;
   border-top-color: var(--bevel-shadow);
@@ -955,96 +958,110 @@ select:focus-visible {
   border-bottom-color: var(--bevel-highlight);
   background-color: #E2DDD0;
   overflow: hidden;
-  min-height: 200px;
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-shrink: 0;
 }
 
-.work-frame img {
+.work-card .work-frame img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   display: block;
 }
 
 /* Styled Placeholder for Missing Screenshot */
 .work-placeholder {
-  padding: 40px 20px;
-  text-align: center;
   width: 100%;
+  height: 100%;
+  padding: 20px 16px;
+  text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
+  background-color: #DFDACD;
 }
 
 .work-placeholder-icon {
-  width: 40px;
-  height: 40px;
-  margin-bottom: 4px;
+  font-size: 1.85rem;
+  line-height: 1;
+  margin-bottom: 2px;
+  display: inline-block;
 }
 
 .work-placeholder-tag {
   font-family: var(--font-pixel);
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
   color: var(--color-primary);
   background: var(--bg-panel);
-  padding: 4px 8px;
+  padding: 3px 6px;
   border: 1px solid var(--bevel-shadow);
+  letter-spacing: 0.04em;
+}
+
+.work-placeholder strong,
+.work-placeholder-title {
+  font-family: var(--font-pixel);
+  font-size: 1.05rem;
+  color: var(--color-primary);
+  line-height: 1.2;
 }
 
 .work-placeholder-note {
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   color: var(--color-text-secondary);
 }
 
 .work-card-content h3 {
-  font-size: 1.4rem;
-  margin-bottom: 8px;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  line-height: 1.3;
+  margin-bottom: 10px;
+  color: var(--color-primary);
 }
 
 .work-card-content p {
   color: var(--color-text-secondary);
-  margin-bottom: 16px;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  margin-bottom: 20px;
   flex-grow: 1;
 }
 
+/* Card Footer & Action Area */
 .work-card-footer {
   margin-top: auto;
   padding-top: 16px;
   border-top: 1px dashed var(--bevel-shadow);
   display: flex;
   flex-direction: column;
-  align-items: stretch;
+  gap: 10px;
   width: 100%;
 }
 
-.work-card-actions-grid {
+.work-card-actions-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 10px;
   width: 100%;
   align-items: stretch;
 }
 
-.work-card-actions-grid.single-action,
-.work-card-actions-grid:has(> :only-child) {
-  grid-template-columns: 1fr;
-}
-
-.work-card-actions-grid.single-action > *,
-.work-card-actions-grid > :only-child,
-.work-card-btn.btn-whatsapp-full {
-  grid-column: 1 / -1;
+.work-card-actions-row-secondary {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
   width: 100%;
 }
 
 .work-card-btn {
-  min-height: 46px;
-  height: 46px;
-  padding: 0 8px;
+  min-height: 40px;
+  height: 40px;
+  padding: 0 10px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -1059,8 +1076,13 @@ select:focus-visible {
   box-shadow: 2px 2px 0 var(--dark-edge);
 }
 
+.work-card-actions-row-secondary .work-card-btn {
+  width: auto;
+  align-self: flex-start;
+}
+
 .work-card-btn .ai-bot-icon {
-  font-size: 1rem;
+  font-size: 0.95rem;
   line-height: 1;
   display: inline-flex;
   align-items: center;
@@ -1072,45 +1094,17 @@ select:focus-visible {
   display: block;
 }
 
-.work-card-details-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  margin-top: 16px;
-  color: var(--color-primary);
-  text-decoration: none;
-  font-family: var(--font-sans);
-  font-size: 0.9375rem;
-  font-weight: 600;
-  background: transparent;
-  border: none;
-  box-shadow: none;
-  padding: 0;
-  text-align: left;
-  align-self: flex-start;
-  transition: color 0.15s ease;
-}
-
-.work-card-details-link:hover {
-  text-decoration: underline;
-  color: var(--color-primary-dark);
-}
-
-.work-card-details-link:focus-visible {
-  outline: 3px dashed var(--color-primary) !important;
-  outline-offset: 2px !important;
-}
-
-@media (max-width: 480px) {
-  .work-card-actions-grid {
+@media (max-width: 540px) {
+  .work-card-actions-row {
     grid-template-columns: 1fr;
-    gap: 10px;
+    gap: 8px;
   }
 
-  .work-card-btn {
+  .work-card-btn,
+  .work-card-actions-row-secondary .work-card-btn {
     width: 100%;
-    min-height: 46px;
-    height: 46px;
+    min-height: 42px;
+    height: 42px;
     font-size: 0.875rem;
     padding: 0 12px;
   }
