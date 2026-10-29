@@ -564,8 +564,8 @@
     const btnVoice = container.querySelector(".btn-voice");
     const btnAutoPlay = container.querySelector(".btn-autoplay");
     const btnReset = container.querySelector(".btn-reset");
-    const btnClose = container.querySelector(".btn-modal-close, .btn-modal-exit, .media-win-btn[aria-label='Close']");
-    const btnMax = container.querySelector(".btn-modal-max, .media-win-btn[aria-label='Maximize']");
+    const btnClose = container.querySelector(".btn-modal-close, .btn-modal-exit, .btn-page-close, .btn-simulator-exit, .media-win-btn[aria-label*='Close']");
+    const btnMax = container.querySelector(".btn-modal-max, .btn-page-max, .media-win-btn[aria-label*='Maximize']");
     const chatForm = container.querySelector(".chat-form-row");
     const chatInput = container.querySelector(".chat-text-input");
     const btnSend = container.querySelector(".chat-send-btn");
@@ -1190,15 +1190,51 @@
     };
   }
 
+  /**
+   * Dedicated Simulator Page Navigation (Close button, Esc key, Back to Home)
+   */
+  function initSimulatorPageNavigation() {
+    function goBack() {
+      if (window.history.length > 1 && document.referrer && document.referrer.includes(window.location.host)) {
+        window.history.back();
+      } else {
+        window.location.href = "/";
+      }
+    }
+
+    const closeBtns = document.querySelectorAll(".btn-page-close, .btn-simulator-exit, .menu-back-link");
+    closeBtns.forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        goBack();
+      });
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        const modal = document.getElementById("ai-chat-simulator-modal");
+        if (!modal || modal.hasAttribute("hidden") || !modal.classList.contains("is-active")) {
+          if (document.querySelector(".page-standalone-window")) {
+            e.preventDefault();
+            goBack();
+          }
+        }
+      }
+    });
+  }
+
   // Auto-initialize when DOM is ready
   document.addEventListener("DOMContentLoaded", () => {
-    // 1. Initialize any static inline simulators on the page (e.g. demo/index.html, work/star-gym)
+    // 1. Initialize any static inline / standalone simulators on the page
     const staticWindows = document.querySelectorAll(".retro-chat-window:not(.modal-window)");
     staticWindows.forEach(win => {
       initChatSimulator(win);
     });
 
-    // 2. Initialize modal system
+    // 2. Initialize dedicated simulator page navigation
+    initSimulatorPageNavigation();
+
+    // 3. Initialize modal system
     initModalManager();
   });
 })();

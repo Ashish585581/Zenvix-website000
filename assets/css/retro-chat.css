@@ -903,3 +903,105 @@ body.chat-modal-open {
   }
 }
 
+/* ==========================================================================
+   Dedicated AI Simulator Page Styles (/ai-simulator/)
+   ========================================================================== */
+.simulator-page-main {
+  padding: 32px 0 64px;
+}
+
+.simulator-breadcrumb {
+  margin: 8px 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-pixel);
+  font-size: 0.88rem;
+}
+
+.back-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: none;
+  background-color: var(--bg-panel);
+  border: 1px solid;
+  border-top-color: var(--bevel-highlight);
+  border-left-color: var(--bevel-highlight);
+  border-right-color: var(--dark-edge);
+  border-bottom-color: var(--dark-edge);
+  box-shadow: 1px 1px 0 var(--dark-edge);
+  padding: 4px 10px;
+}
+
+.back-home-link:hover {
+  background-color: var(--color-primary);
+  color: #ffffff;
+  border-color: var(--dark-edge);
+}
+
+.simulator-page-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 28px;
+}
+
+.simulator-page-header h1 {
+  margin-bottom: 12px;
+}
+
+.simulator-page-header p {
+  font-size: 1.15rem;
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+}
+
+.simulator-window-wrapper {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  width: 100%;
+}
+
+.page-standalone-window {
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 6px 6px 0 var(--dark-edge);
+  transition: max-width 0.2s ease;
+}
+
+.page-standalone-window.is-maximized {
+  max-width: 100%;
+}
+
+.page-standalone-window.is-maximized .retro-chat-viewport {
+  min-height: 60vh;
+  min-height: 60dvh;
+  max-height: 75vh;
+  max-height: 75dvh;
+}
+
+/* Chat area min-height with dvh requirement */
+.page-standalone-window .retro-chat-viewport {
+  min-height: 380px;
+  min-height: 48dvh;
+  max-height: 560px;
+  max-height: 58dvh;
+  overflow-y: auto;
+}
+
+@media (max-width: 640px) {
+  .simulator-page-main {
+    padding: 16px 0 40px;
+  }
+  
+  .page-standalone-window .retro-chat-viewport {
+    min-height: 320px;
+    min-height: 44dvh;
+    max-height: 54dvh;
+    padding: 12px 8px;
+  }
+}
+
+

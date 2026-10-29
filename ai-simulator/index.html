@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live AI Chat Simulator — ZENVIX AUTOMATION | Aria AI Star Gym Demo</title>
+  <meta name="description" content="Experience our live 1990s retro AI WhatsApp chatbot simulator. Chat with Aria AI (built for Star Gym &amp; Fitness) to explore membership plans, branch timings, facilities, and booking.">
+  
+  <!-- Open Graph / Meta -->
+  <meta property="og:title" content="Live AI Chat Simulator — ZENVIX AUTOMATION">
+  <meta property="og:description" content="Interactive 1990s retro WhatsApp chatbot simulator for Star Gym &amp; Fitness. Explore plans, timings, amenities, and book instant trial passes.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/ai-simulator/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Typography: DM Serif Display, IBM Plex Sans, Pixelify Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Sans:wght@400;500;600&family=Pixelify+Sans:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Shared Stylesheets -->
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/retro-chat.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- TOP DECORATIVE ANIMATION STRIP -->
+  <aside class="top-strip" aria-label="Decorative retro runner scene">
+    <div class="strip-canvas-wrap">
+      <div class="strip-clouds"></div>
+      <div class="strip-ground"></div>
+      <div class="strip-scene">
+        <div class="strip-runner">
+          <img src="/assets/icons/runner.svg" alt="" aria-hidden="true" width="28" height="28">
+        </div>
+        <div class="strip-obstacles">
+          <div class="strip-obstacle">
+            <img src="/assets/icons/obstacle.svg" alt="" aria-hidden="true" width="16" height="20">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="strip-controls">
+      <span class="strip-title-tag">RETRO RUNNER v1.0</span>
+      <button type="button" class="strip-btn" aria-label="Pause animation" aria-pressed="false">
+        <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3" height="12"/><rect x="10" y="2" width="3" height="12"/></svg>
+        <span>Pause</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- HEADER & NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="site-logo" aria-label="Zenvix Automation Home">
+        <span class="logo-wordmark">Zenvix</span>
+      </a>
+
+      <button type="button" class="mobile-menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle Navigation">
+        ☰ Menu
+      </button>
+
+      <nav id="primary-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/services/" class="nav-link">Services</a></li>
+          <li><a href="/work/" class="nav-link">Our Work</a></li>
+          <li><a href="/about/" class="nav-link">About</a></li>
+          <li><a href="/contact/" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="/demo/" class="btn btn-primary btn-small nav-cta">Request a Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="main-content" class="simulator-page-main">
+    <div class="container">
+
+      <!-- Breadcrumb Navigation with Back to Home -->
+      <nav class="breadcrumb-nav simulator-breadcrumb" aria-label="Breadcrumb">
+        <a href="/" class="back-home-link" id="simulator-back-home" aria-label="Back to home page">
+          <span aria-hidden="true">&larr;</span> <span>Back to Home</span>
+        </a>
+        <span class="breadcrumb-separator" aria-hidden="true">/</span>
+        <span aria-current="page">Live AI Chat Simulator</span>
+      </nav>
+
+      <!-- Section Header -->
+      <div class="simulator-page-header">
+        <span class="section-tag">LIVE BOT SIMULATOR // v2.0</span>
+        <h1>Live AI Chat Simulator</h1>
+        <p>
+          Experience our interactive 1990s retro WhatsApp chatbot simulator. Chat with <strong>Aria AI</strong> (built for Star Gym &amp; Fitness) to see how she explains membership pricing, shares branch details, answers facility queries, and schedules instant free demo passes.
+        </p>
+      </div>
+
+      <!-- Centered Simulator Window (Max-Width ~900px) -->
+      <div class="simulator-window-wrapper">
+        <div class="retro-chat-window page-standalone-window" id="gym-ai-chat-simulator">
+
+          <!-- Retro Window Title Bar -->
+          <div class="retro-title-strip">
+            <div class="title-left">
+              <span class="retro-box-dots" aria-hidden="true"><span></span><span></span></span>
+              <span>ZENVIX_CHAT_95.EXE // ARIA_AI_STAR_GYM_CONCIERGE</span>
+            </div>
+            <div class="media-window-controls">
+              <button type="button" class="media-win-btn btn-page-min" aria-label="Minimize window" title="Minimize">_</button>
+              <button type="button" class="media-win-btn btn-page-max" aria-label="Maximize window" title="Expand / Standard">□</button>
+              <button type="button" class="media-win-btn btn-page-close" aria-label="Close and return to previous page" title="Close (Esc)">✕</button>
+            </div>
+          </div>
+
+          <!-- Retro Window Menu Bar -->
+          <div class="retro-window-menu" aria-hidden="true">
+            <span><u>F</u>ile</span>
+            <span><u>E</u>dit</span>
+            <span><u>V</u>iew</span>
+            <span><u>M</u>essenger</span>
+            <span><u>A</u>udio</span>
+            <a href="/" class="menu-back-link" style="margin-left: auto; color: inherit; text-decoration: none;" title="Go back to Home">← Back to Home [Esc]</a>
+          </div>
+
+          <!-- Chat App Header -->
+          <div class="chat-app-header">
+            <div class="chat-ai-profile">
+              <div class="chat-avatar-box" aria-hidden="true">
+                <div class="avatar-pixel-face">
+                  <span class="avatar-eye left"></span>
+                  <span class="avatar-eye right"></span>
+                  <span class="avatar-mouth"></span>
+                </div>
+              </div>
+              <div class="chat-profile-meta">
+                <h2 style="font-size: 1.1rem; margin: 0; color: #ffffff;">Aria AI — Star Gym Concierge</h2>
+                <p><span class="online-indicator">● Online</span> • WhatsApp Cloud API • 9 Branches • <em>Live Demo</em></p>
+              </div>
+            </div>
+
+            <!-- Voice & Simulator Controls -->
+            <div class="chat-header-actions">
+              <div class="chat-audio-wave" aria-hidden="true" title="Audio voice frequency">
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+              </div>
+              <button type="button" class="chat-tool-btn btn-voice is-active" aria-pressed="true" aria-label="Toggle voice speech synthesis">
+                <span>🔊</span> <span>Voice: ON</span>
+              </button>
+              <button type="button" class="chat-tool-btn btn-reset" aria-label="Reset conversation">
+                <span>↺</span> <span>Reset</span>
+              </button>
+              <button type="button" class="chat-tool-btn btn-simulator-exit" aria-label="Back to home page">
+                <span>✕</span> <span>Close</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Main Scrollable Chat Log -->
+          <div class="retro-chat-viewport" role="log" aria-live="polite" aria-label="Live conversation with Aria AI">
+            <!-- Messages dynamically populated by retro-chat.js -->
+          </div>
+
+          <!-- Typing Indicator -->
+          <div class="chat-typing-box" aria-hidden="true" style="display: none;">
+            <span>Aria AI is typing</span>
+            <div class="typing-dot-anim">
+              <span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <!-- Error Alert Banner -->
+          <div class="chat-error-banner" style="display: none;" role="alert">
+            <span>⚠️ Unable to process message. Please check input and try again.</span>
+            <button type="button" class="chat-error-dismiss" aria-label="Dismiss error">✕</button>
+          </div>
+
+          <!-- Chat Input & Quick Action Chips -->
+          <div class="chat-input-deck">
+            <!-- Quick Prompt Chips -->
+            <div class="chat-chips-bar" aria-label="Quick questions">
+              <span class="chips-label">QUICK PROMPT:</span>
+              <button type="button" class="chat-prompt-chip" data-action="pricing">💰 Pricing Plans</button>
+              <button type="button" class="chat-prompt-chip" data-action="demo">🏋️ Book Free Demo</button>
+              <button type="button" class="chat-prompt-chip" data-action="branches">📍 Gym Branches</button>
+              <button type="button" class="chat-prompt-chip" data-action="trainers">💪 Trainers</button>
+              <button type="button" class="chat-prompt-chip" data-action="facilities">🧖 Facilities &amp; Steam</button>
+              <button type="button" class="chat-prompt-chip" data-action="timings">⏰ Operating Hours</button>
+            </div>
+
+            <!-- Interactive Message Input -->
+            <form class="chat-form-row" onsubmit="return false;">
+              <input type="text" 
+                     class="chat-text-input" 
+                     placeholder="Ask about plans, timings, facilities, or book a free trial..." 
+                     aria-label="Message to Aria AI">
+              <button type="submit" class="chat-send-btn" aria-label="Send message">
+                <span>↵</span> <span>SEND</span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Bottom WhatsApp Call-To-Action Dock -->
+          <div class="chat-bottom-cta">
+            <div class="chat-bottom-cta-text">
+              <strong>Want this exact WhatsApp bot for your gym or business?</strong> Custom branded &amp; deployed in 48 hours.
+            </div>
+            <a href="https://wa.me/918509352128?text=Hi%20Zenvix%2C%20I%20tested%20the%20AI%20Chat%20Simulator%20on%20your%20website%20and%20want%20to%20discuss%20a%20similar%20system%20for%20my%20business." 
+               class="btn btn-whatsapp btn-small" 
+               target="_blank" 
+               rel="noopener noreferrer">
+              <img src="/assets/icons/whatsapp.svg" alt="" aria-hidden="true" width="16" height="16">
+              <span>Deploy This for Your Business</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- PERSISTENT FLOATING WHATSAPP SHORTCUT -->
+  <a href="https://wa.me/918509352128?text=Hi%20Zenvix%2C%20I%E2%80%99d%20like%20to%20know%20more%20about%20your%20automation%20services." 
+     class="floating-whatsapp" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Chat on WhatsApp (+91 85093 52128)"
+     data-wa-message="Hi Zenvix, I’d like to know more about your automation services.">
+    <img src="/assets/icons/whatsapp.svg" alt="" aria-hidden="true" width="22" height="22">
+    <span>Chat on WhatsApp</span>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo-wordmark">Zenvix</span>
+          <span class="tagline">“Innovation in Motion”</span>
+          <p class="secondary-text">
+            Practical WhatsApp bots, workflow automation, custom CRMs and websites for growing businesses across India.
+          </p>
+          <p class="secondary-text">
+            <strong>Location:</strong> Siliguri, West Bengal, India
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Pages</h4>
+          <ul class="footer-nav-list">
+            <li><a href="/">Home</a></li>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/work/">Our Work</a></li>
+            <li><a href="/languages/">Languages</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/demo/">Request a Demo</a></li>
+            <li><a href="/ai-simulator/">AI Chat Simulator</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-nav-list">
+            <li><a href="/services/whatsapp-coexistence/">WhatsApp Co-existence</a></li>
+            <li><a href="/services/multilingual-bots/">Multilingual Bots</a></li>
+            <li><a href="/services/multi-level-ai-agents/">Multi-Level AI Agents</a></li>
+            <li><a href="/services/whatsapp-ai-chatbots/">WhatsApp AI Chatbots</a></li>
+            <li><a href="/services/custom-crm/">Custom CRMs</a></li>
+            <li><a href="/services/website-building/">Website Building</a></li>
+            <li><a href="/services/seo/">SEO</a></li>
+            <li><a href="/services/digital-marketing/">Digital Marketing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-nav-list">
+            <li><a href="tel:+918509352128">+91 85093 52128</a></li>
+            <li><a href="tel:+918906367958">+91 89063 67958</a></li>
+            <li><a href="mailto:zenvixautomation@gmail.com">zenvixautomation@gmail.com</a></li>
+            <li><span>Siliguri, West Bengal, India</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 ZENVIX AUTOMATION. All rights reserved.</div>
+        <div>Built with restrained 1990s retro design and modern web standards.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/assets/js/config.js"></script>
+  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/retro-chat.js"></script>
+</body>
+</html>
