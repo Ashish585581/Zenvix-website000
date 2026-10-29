@@ -775,13 +775,35 @@ select:focus-visible {
 .diagram-svg-wrap {
   width: 100%;
   max-width: 380px;
+  height: 240px;
   margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
 }
 
-.diagram-svg-wrap svg {
+.diagram-svg-wrap svg,
+.diagram-svg-wrap img,
+.diagram-img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
   display: block;
+}
+
+@media (max-width: 600px) {
+  .retro-diagram-box {
+    padding: 16px;
+    margin: 8px;
+  }
+  .diagram-svg-wrap {
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 380 / 240;
+  }
 }
 
 .diagram-caption {
