@@ -972,6 +972,18 @@ select:focus-visible {
   display: block;
 }
 
+.work-card .work-frame.work-frame--fit {
+  height: auto;
+  background-color: #F9F0E1;
+}
+
+.work-card .work-frame.work-frame--fit img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
 /* Styled Placeholder for Missing Screenshot */
 .work-placeholder {
   width: 100%;
