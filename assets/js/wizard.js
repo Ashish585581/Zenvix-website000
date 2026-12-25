@@ -1,5 +1,5 @@
 /**
- * ZENVIX AUTOMATION - Demo Request Installer Wizard
+ * ZENVIX SOLUTIONS - Demo Request Installer Wizard
  * 3-step retro installer wizard using only checkboxes, radio buttons, and action buttons.
  * State kept in memory only. No tracking, storage, or backend calls.
  */

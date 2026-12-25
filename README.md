@@ -1,6 +1,6 @@
-# ZENVIX AUTOMATION — Marketing Website
+# ZENVIX SOLUTIONS — Marketing Website
 
-A complete, responsive marketing website for **ZENVIX AUTOMATION** built with vanilla HTML, CSS, and JavaScript featuring a restrained 1990s retro visual aesthetic with square corners, 2px beveled borders, retro panel title bars, and an interactive top runner animation strip.
+A complete, responsive marketing website for **ZENVIX SOLUTIONS** built with vanilla HTML, CSS, and JavaScript featuring a restrained 1990s retro visual aesthetic with square corners, 2px beveled borders, retro panel title bars, and an interactive top runner animation strip.
 
 ---
 
@@ -49,7 +49,7 @@ Every page is organized as a dedicated directory containing an `index.html` file
 All business and contact details are centralized in **`assets/js/config.js`**:
 ```javascript
 const CONFIG = {
-  businessName: "ZENVIX AUTOMATION",
+  businessName: "ZENVIX SOLUTIONS",
   tagline: "Innovation in Motion",
   founder: "Kunal Jha",
   coFounder: "Ashish Chettri",
@@ -74,7 +74,7 @@ To update details, edit `assets/js/config.js` and verify static fallbacks in HTM
 - Currently, "Zenvix" renders as a dark navy wordmark in **DM Serif Display** with system-font fallbacks.
 - When an official vector or raster logo is supplied:
   1. Place the logo file into `assets/icons/logo.svg` (or `logo.png`).
-  2. In the header and footer of each HTML file, replace `<span class="logo-wordmark">Zenvix</span>` with `<img src="/assets/icons/logo.svg" alt="Zenvix Automation" class="site-logo-img">`.
+  2. In the header and footer of each HTML file, replace `<span class="logo-wordmark">Zenvix</span>` with `<img src="/assets/icons/logo.svg" alt="Zenvix Solutions" class="site-logo-img">`.
 
 ### Work Screenshots
 The repository expects screenshots at these exact paths:
@@ -161,7 +161,7 @@ Zenvix/
 ## 7. Missing Assets and Pending Client Inputs
 
 The following assets must be supplied by the business owner:
-- [ ] Official ZENVIX AUTOMATION graphic logo (if a custom emblem is desired instead of the current Serif wordmark).
+- [ ] Official ZENVIX SOLUTIONS graphic logo (if a custom emblem is desired instead of the current Serif wordmark).
 - [ ] High-resolution screenshot of Aria AI WhatsApp bot for Star Gym & Fitness (`assets/work/star-gym.png`).
 - [ ] High-resolution screenshot of Danny's Fitness Studio website (`assets/work/dannys.png`).
 - [ ] Production web domain configuration for canonical tags and social preview cards.

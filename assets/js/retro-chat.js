@@ -1,5 +1,5 @@
 /**
- * ZENVIX AUTOMATION - 1990s Retro AI Chat Simulator
+ * ZENVIX SOLUTIONS - 1990s Retro AI Chat Simulator
  * Interactive WhatsApp Bot Experience (Aria AI for Star Gym & Fitness)
  * High-contrast, keyboard-interactive, voice-enabled with Web Speech synthesis,
  * full conversation context memory, follow-up intent resolution, and modal lifecycle.
@@ -16,13 +16,13 @@
     },
 
     about_aria: {
-      text: "I am <strong>Aria AI</strong>, the virtual membership concierge created by <strong>Zenvix Automation</strong> for Star Gym &amp; Fitness! 🤖<br><br>I handle member enquiries, explain membership plans, show branch schedules, and issue instant VIP trial passes 24/7 on WhatsApp and the web. How can I help you right now?",
-      spoken: "I am Aria, an AI concierge built by Zenvix Automation for Star Gym and Fitness. I am here 24/7 to answer pricing questions, branch timings, and book your workout sessions."
+      text: "I am <strong>Aria AI</strong>, the virtual membership concierge created by <strong>Zenvix Solutions</strong> for Star Gym &amp; Fitness! 🤖<br><br>I handle member enquiries, explain membership plans, show branch schedules, and issue instant VIP trial passes 24/7 on WhatsApp and the web. How can I help you right now?",
+      spoken: "I am Aria, an AI concierge built by Zenvix Solutions for Star Gym and Fitness. I am here 24/7 to answer pricing questions, branch timings, and book your workout sessions."
     },
 
     about_zenvix: {
-      text: "<strong>Zenvix Automation</strong> is a modern automation agency based in Siliguri, West Bengal. They build custom WhatsApp AI chatbots, multi-level AI agent workflows, CRMs, and high-performance websites for businesses across India! 🚀",
-      spoken: "Zenvix Automation builds WhatsApp chatbots, automated workflows, custom CRMs, and websites for growing businesses across India."
+      text: "<strong>Zenvix Solutions</strong> is a modern automation agency based in Siliguri, West Bengal. They build custom WhatsApp AI chatbots, multi-level AI agent workflows, CRMs, and high-performance websites for businesses across India! 🚀",
+      spoken: "Zenvix Solutions builds WhatsApp chatbots, automated workflows, custom CRMs, and websites for growing businesses across India."
     },
 
     pricing: {
@@ -465,8 +465,8 @@
       return RESPONSES.about_aria;
     }
 
-    // Identity: Zenvix Automation
-    if (/\b(zenvix|zenvix automation|company|agency|who built you)\b/i.test(text)) {
+    // Identity: Zenvix Solutions
+    if (/\b(zenvix|zenvix solutions|zenvix automation|company|agency|who built you)\b/i.test(text)) {
       return RESPONSES.about_zenvix;
     }
 

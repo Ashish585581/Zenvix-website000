@@ -1,5 +1,5 @@
 /**
- * ZENVIX AUTOMATION - Core Interactive Behaviors
+ * ZENVIX SOLUTIONS - Core Interactive Behaviors
  * Header navigation, mobile menu, animation strip runner controls,
  * and progressive WhatsApp link enhancements.
  */

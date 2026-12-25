@@ -1,10 +1,10 @@
 /**
- * ZENVIX AUTOMATION - Shared Configuration & Helpers
+ * ZENVIX SOLUTIONS - Shared Configuration & Helpers
  * Owner-supplied business details and WhatsApp URL builder.
  */
 
 const CONFIG = {
-  businessName: "ZENVIX AUTOMATION",
+  businessName: "ZENVIX SOLUTIONS",
   tagline: "Innovation in Motion",
   founder: "Kunal Jha",
   coFounder: "Ashish Chettri",
